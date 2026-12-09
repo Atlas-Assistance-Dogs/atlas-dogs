@@ -178,7 +178,7 @@
             <value>
                 <fullName>InfoAgreement</fullName>
                 <default>false</default>
-                <label>IT and SensitiveInformation Agreement</label>
+                <label>IT and Sensitive Info Agreement</label>
             </value>
             <value>
                 <fullName>ParticipationAgreement</fullName>
