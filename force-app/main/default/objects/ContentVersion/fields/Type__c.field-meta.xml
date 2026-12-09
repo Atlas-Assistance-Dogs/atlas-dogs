@@ -176,6 +176,11 @@
                 <label>Provider Release Form</label>
             </value>
             <value>
+                <fullName>InfoAgreement</fullName>
+                <default>false</default>
+                <label>IT and SensitiveInformation Agreement</label>
+            </value>
+            <value>
                 <fullName>ParticipationAgreement</fullName>
                 <default>false</default>
                 <label>Participation Agreement</label>
@@ -286,6 +291,10 @@
         <valueSettings>
             <controllingFieldValue>Na</controllingFieldValue>
             <valueName>FirstAid</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Na</controllingFieldValue>
+            <valueName>InfoAgreement</valueName>
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>Na</controllingFieldValue>
