@@ -86,7 +86,7 @@ private class TestFileControllerRestrictions {
   public static void getRelatedFiles_ReturnsRelatedRecords_ForBoardVolunteerTrainer() {
     RelatedObjects related = getRelatedFilesWithGroups(new List<string>{ 'Board', 'Volunteer', 'Trainer' });
     System.assert(related.items.size() <= 6);
-    System.assertEquals(18, related.total, 'should have 18 total');
+    System.assertEquals(19, related.total, 'should have 19 total');
   }
 
   @isTest
@@ -94,7 +94,7 @@ private class TestFileControllerRestrictions {
     RelatedObjects related = getRelatedFilesWithGroups(new List<string>{ 'Board' });
 
     System.assertEquals(6, related.items.size());
-    System.assertEquals(9, related.total, 'should have 9 files');
+    System.assertEquals(10, related.total, 'should have 10 files');
     System.assertEquals('Board', ((FileInfo)related.items[0]).category);
   }
 
@@ -103,7 +103,7 @@ private class TestFileControllerRestrictions {
     RelatedObjects related = getRelatedFilesWithGroups(new List<string>{ 'Volunteer' });
 
     System.assertEquals(6, related.items.size(), 'should have 6 files returned');
-    System.assertEquals(7, related.total, 'should have 7 total');
+    System.assertEquals(8, related.total, 'should have 8 total');
     Set<String> cats = new Set<String>{ 'N/A', 'Volunteer' };
     for (Object obj : related.items) {
       FileInfo info = (FileInfo)obj;
@@ -116,7 +116,7 @@ private class TestFileControllerRestrictions {
     RelatedObjects related = getRelatedFilesWithGroups(new List<string>{ 'Trainer' });
 
     System.assertEquals(6, related.items.size(), 'should have 6 files returned');
-    System.assertEquals(10, related.total, 'should have 10 total');
+    System.assertEquals(11, related.total, 'should have 11 total');
     Set<String> cats = new Set<String>{ 'N/A', 'Trainer' };
     for (Object obj : related.items) {
       FileInfo info = (FileInfo)obj;
@@ -129,7 +129,7 @@ private class TestFileControllerRestrictions {
     RelatedObjects related = getRelatedFilesWithGroups(new List<string>{ 'Team' });
 
     System.assertEquals(6, related.items.size(), 'should have 6 files returned');
-    System.assertEquals(28, related.total, 'should have 26 total');
+    System.assertEquals(29, related.total, 'should have 29 total');
   }
 
   @isTest
@@ -137,7 +137,7 @@ private class TestFileControllerRestrictions {
     RelatedObjects related = getRelatedFilesWithGroups(new List<string>{ 'Board', 'Trainer' });
 
     System.assertEquals(6, related.items.size(), 'should have 6 files returned');
-    System.assertEquals(15, related.total, 'should have 15 total');
+    System.assertEquals(16, related.total, 'should have 16 total');
   }
 
 }
